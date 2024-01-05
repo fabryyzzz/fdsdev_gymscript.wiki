@@ -36,10 +36,15 @@ This export will return the current exercise.
 ## GetPeso
 ```lua
 local type = "forza"
-exports.fdsdev_gymscript:GetPeso(perkid)
+exports.fdsdev_gymscript:GetPeso(type)
 ```
 This export will return the weight corresponding to the perk level you are at. 
 Works only with theese types:
 * panca
 * spalle
 * bicipiti
+## OpenStats
+```lua
+exports.fdsdev_gymscript:OpenStats()
+```
+This export will open the stats interface.
